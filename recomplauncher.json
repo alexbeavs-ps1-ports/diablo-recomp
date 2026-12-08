@@ -3,17 +3,20 @@
   "format": 1,
   "name": "Diablo Recompiled",
   "repo": "alexbeavs-ps1-ports/diablo-recomp",
-  "game": {
-    "kind": "iso",
-    "label": "Your copy of Diablo (Europe) for the PlayStation, serial SLES-01156: its .cue sheet (with its .bin next to it) or a .chd.",
-    "check": { "ids": ["SLES-01156"] },
-    "dumps": [
-      { "name": "Europe", "size": 653296224, "crc32": "0d207413" }
-    ]
-  },
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your copy of Diablo (Europe) for the PlayStation, serial SLES-01156: its .cue sheet (with its .bin next to it) or a .chd.",
+      "formats": [{ "type": "file", "extensions": ["cue", "chd"] }],
+      "check": { "ids": ["SLES-01156"] },
+      "dumps": [
+        { "name": "Europe", "size": 653296224, "crc32": "0d207413" }
+      ]
+    }
+  ],
   "start": {
     "program": ["Diablo_Recompiled.exe", "Diablo_Recompiled"],
-    "args": ["--disc", "{game}"]
+    "args": ["--disc", "{input:game}"]
   },
   "settings": [
     {
