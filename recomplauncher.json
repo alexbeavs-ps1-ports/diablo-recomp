@@ -16,7 +16,7 @@
   ],
   "start": {
     "program": ["Diablo_Recompiled.exe", "Diablo_Recompiled"],
-    "args": ["--disc", "{input:game}"],
+    "args": ["--disc", "{input:game}", "--launcher"],
     "opens": "launcher"
   },
   "settings": [
